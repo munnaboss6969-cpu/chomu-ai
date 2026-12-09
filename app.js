@@ -2,6 +2,11 @@ const chat = document.getElementById('chat');
  form = document.getElementById('chat-form');
 const input = document.getElementById('message');
 const voiceStatuconsts = document.getElementById('voice-status');
+let memories = JSON.parse(localStorage.getItem('chomu_memories') || '[]');
+
+function saveMemories() {
+  localStorage.setItem('chomu_memories', JSON.stringify(memories));
+}
 
 function addBubble(text, who) {
   const article = document.createElement('article');
