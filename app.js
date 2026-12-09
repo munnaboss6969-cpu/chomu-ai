@@ -1,7 +1,7 @@
 const chat = document.getElementById('chat');
-const form = document.getElementById('chat-form');
+ form = document.getElementById('chat-form');
 const input = document.getElementById('message');
-const voiceStatus = document.getElementById('voice-status');
+const voiceStatuconsts = document.getElementById('voice-status');
 
 function addBubble(text, who) {
   const article = document.createElement('article');
