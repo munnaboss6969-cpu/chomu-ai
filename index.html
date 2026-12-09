@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="CHOMU AI - your personal Bangla and English assistant">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>CHOMU AI</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brandmark">C</div>
+      <div><h1>CHOMU AI</h1><p>Your personal AI assistant</p></div>
+      <span class="status"><i></i> Ready</span>
+    </header>
+
+    <section class="welcome">
+      <div class="orb"><span>✦</span></div>
+      <p class="eyebrow">YOUR PERSONAL ASSISTANT</p>
+      <h2>How can I help<br>you today?</h2>
+      <p class="muted">Ask in বাংলা or English.</p>
+    </section>
+
+    <section class="quick-actions" aria-label="Quick prompts">
+      <button class="prompt" data-prompt="Help me practise IELTS speaking.">🎓 IELTS practice</button>
+      <button class="prompt" data-prompt="Explain this topic in simple Bangla.">📚 Study help</button>
+      <button class="prompt" data-prompt="Help me plan my day.">🗓 Plan my day</button>
+    </section>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <article class="bubble assistant"><b>CHOMU</b><p>আসসালামু আলাইকুম! আমি CHOMU AI. কীভাবে সাহায্য করতে পারি?</p></article>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <button type="button" id="mic" class="icon-btn" aria-label="Voice input">🎙</button>
+      <input id="message" autocomplete="off" placeholder="Message CHOMU AI..." aria-label="Your message">
+      <button class="send" type="submit" aria-label="Send message">➤</button>
+    </form>
+    <p id="voice-status" class="hint">Prototype mode · AI connection will be added in the next step</p>
+
+    <nav class="bottom-nav">
+      <button class="active" data-tab="chat">◉<small>Chat</small></button>
+      <button data-tab="memory">▣<small>Memory</small></button>
+      <button data-tab="settings">⚙<small>Settings</small></button>
+    </nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
